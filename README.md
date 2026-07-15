@@ -5,7 +5,7 @@
 
 ---
 
-## 🔍 Ce que je fais
+##  Ce que je fais
 
 | Domaine | Technologies |
 |---------|--------------|
