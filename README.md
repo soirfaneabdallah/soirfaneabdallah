@@ -1,7 +1,7 @@
-# 👋 Bonjour, je suis Abdallah Houmadi SOIRFANE
+#  Bonjour, je suis Abdallah Houmadi SOIRFANE
 
-🇰🇲 **Originaire des Comores**  
-🧠 **Thèse** : Apprentissage itératif et architectures JEPA pour la planification hiérarchique
+ **Originaire des Comores**  
+ **Thèse** : Apprentissage itératif et architectures JEPA pour la planification hiérarchique
 
 ---
 
@@ -16,20 +16,20 @@
 
 ---
 
-## 📂 Projets phares
+##  Projets phares
 
-### 🧠 JEPA from scratch
+###  JEPA from scratch
 Implémentation d'une architecture JEPA en PyTorch pour comprendre les mécanismes d'apprentissage auto-supervisé par prédiction dans l'espace latent.
 
-### 🐠 Vision Lab – Classification d'espèces marines
+###  Vision Lab – Classification d'espèces marines
 Pipeline YOLOv8 + DINOv2 + réseau dense : 96% accuracy sur 28 espèces de poissons récifaux.
 
-### 🗑️ Classification de déchets par CNN
+###  Classification de déchets par CNN
 Deux modèles CNN (3,8M et 0,56M paramètres) avec transfert learning sur données locales.
 
 ---
 
-## 📄 Publications
+##  Publications
 - Ben Ali, M., Falahou, A., Rasmiat, A., **Soirfane, A. M.**, Bacar, A.-H. H., & Mbae, O. K. (2024). *Design and Implementation of an Extranet Web Application for Collaborative Education at the Faculty of Sciences and Techniques – Comoros*. American Journal of Interdisciplinary Research and Innovation, 3(1). [doi.org/10.54536/ajiri.v3i1.2353](https://doi.org/10.54536/ajiri.v3i1.2353)
 
 ---
