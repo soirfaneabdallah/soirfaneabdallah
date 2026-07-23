@@ -35,7 +35,7 @@ Deux modèles CNN (3,8M et 0,56M paramètres) avec transfert learning sur donné
 ---
 
 ## 📫 Me contacter
-- ✉️ soirfaneabdallahhoumadi863@gmail.com
+- ✉️ soirfaneabdallah@gmail.com
 - 🔗 [LinkedIn](https://km.linkedin.com/in/soirfane-abdallah-houmadi-7576a32a6)
 - 🐙 [GitHub](https://github.com/soirfaneabdallah)
 
