@@ -1,7 +1,6 @@
 #  Bonjour, je suis Abdallah Houmadi SOIRFANE
 
  **Originaire des Comores**  
- **Thèse** : Apprentissage itératif et architectures JEPA pour la planification hiérarchique
 
 ---
 
