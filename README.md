@@ -1,6 +1,6 @@
 # Bonjour, je suis Abdallah Houmadi SOIRFANE
 
-**Originaire des Comores 🇰🇲 | Ingénieur en apprentissage profond et vision par ordinateur**
+**Originaire des Comores 🇰🇲**
 
 Je m'intéresse à la compréhension des mécanismes d'apprentissage des réseaux de neurones, à la construction de représentations visuelles et à leur capacité à évoluer face à de nouvelles données sans perdre les connaissances précédemment acquises.
 
